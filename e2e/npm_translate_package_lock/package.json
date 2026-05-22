@@ -6,7 +6,7 @@
         ]
     },
     "dependencies": {
-        "botframework-connector": "4.19.3",
+        "botframework-connector": "4.23.3",
         "karma-typescript": "5.5.4",
         "lodash": "4.17.21"
     },
